@@ -1,0 +1,16 @@
+resources:
+  jobs:
+    demo_job:
+      name: Demo_Job
+      tasks:
+        - task_key: run_noteboook_one
+          notebook_task:
+            notebook_path: ../notebooks/notebook_1.ipynb
+          environment_key: Default
+      queue:
+        enabled: true
+      environments:
+        - environment_key: Default
+          spec:
+            environment_version: "4"
+      performance_target: PERFORMANCE_OPTIMIZED

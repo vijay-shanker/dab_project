@@ -1,0 +1,12 @@
+.databricks/
+__pycache__/
+*.egg-info
+.venv/
+scratch/**
+!scratch/README.md
+**/explorations/**
+**/!explorations/README.md
+.venv_*/
+.vscode/
+.ipynb_checkpoints/
+.DS_Store
